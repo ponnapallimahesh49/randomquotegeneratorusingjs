@@ -1,0 +1,41 @@
+<html>
+  <head>
+    <title>Promises</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="flex justify-center mt-12 bg-amber-50">
+  <div id="MainBox" class="flex flex-col items-center  rounded-md ">
+    <div class="flex  items-center gap-6  p-6 rounded-md">
+      <h1 class="text-3xl font-semibold text-gray-600">Random Quote Generator</h1>
+      <button id="button-class" class="border-2 px-4 py-2 rounded-md text-amber-800 bg-amber-200 hover:bg-amber-400 transition">
+        Generate a Quote
+      </button>
+    </div>
+ <div id="result"
+    class="bg-white w-full max-w-2xl min-h-[150px] text-xl text-gray-700 font-medium p-6 rounded-md shadow-lg text-center flex items-center justify-center transition">
+    Your quote will appear here...
+  </div>
+  <div class="flex gap-4 mt-4">
+  <button id="like-quote" class="bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded">
+    🫡 Like
+  </button>
+  <button id="copy-text" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">
+    📋Copy
+  </button>
+</div>
+
+<!-- Liked Quotes Section -->
+<div class="mt-8 w-full max-w-2xl">
+  <h2 class="text-xl font-semibold text-gray-800 mb-2">😇 List of Liked Quotes:</h2>
+  <ul id="liked-list" class="list-disc list-inside"></ul>
+</div>
+<button id="clear-btn" class="bg-red-500 hover:bg-red-700 p-3 rounded text-white">Clear all Liked Quotes</button>
+
+  </div>
+  
+
+  <script src="promises.js"></script>
+</body>
+
+</html>
